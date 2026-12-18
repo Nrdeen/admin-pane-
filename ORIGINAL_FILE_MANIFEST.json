@@ -1,0 +1,166 @@
+{
+  "generatedAt": "2026-12-18T15:55:16.033Z",
+  "sourceRepo": "C:\\Users\\nrdan\\Desktop\\saudiproje-main",
+  "files": [
+    {
+      "path": "src/components/Modal.tsx",
+      "sha256": "1752aa0ee25c17dcf41effa573e753f73ee97377b84c6ed09e1b7dca2815094f"
+    },
+    {
+      "path": "src/components/SafeImage.tsx",
+      "sha256": "f6544decee382b9758b14e4fc2476e906e6b4118531dbd7f2323831371f84561"
+    },
+    {
+      "path": "src/components/admin/AdminAiCommandCenterSection.tsx",
+      "sha256": "215efdcf98e19fc839c7a86ea02c043efe3227ee3b138c0decb7642d3801c6fa"
+    },
+    {
+      "path": "src/components/admin/AdminAuditSection.tsx",
+      "sha256": "0dacbcaced9b33f09a5a3163468c41c432076abfafb5bdb3b8d29fbc8d350d6b"
+    },
+    {
+      "path": "src/components/admin/AdminCatalogSection.tsx",
+      "sha256": "17aa434ae7f7fc3c8ef2d2b8c67435fada69ce932d3f25eca4871202be3d826a"
+    },
+    {
+      "path": "src/components/admin/AdminCommissionsSection.tsx",
+      "sha256": "20adefd12439bc77b6b6fa60b7479032020a639bfce04953e5135e1434c51047"
+    },
+    {
+      "path": "src/components/admin/AdminContentSection.tsx",
+      "sha256": "fca10f8c1e1df1040ea09302c411f3cc52f026ce025da35d169db0ba5c663fa4"
+    },
+    {
+      "path": "src/components/admin/AdminDesignStudioSection.tsx",
+      "sha256": "c83fe7be7b09909d8b4411e2f69d85fb88c56a6d51f5d5cea69d0bcd721ba497"
+    },
+    {
+      "path": "src/components/admin/AdminInquiriesSection.tsx",
+      "sha256": "b76f0a0675f8c6c761ed95bec8cd02b568a9a102ecd53b3dc28689bae720d79f"
+    },
+    {
+      "path": "src/components/admin/AdminIntelligentReportsSection.tsx",
+      "sha256": "472e9275a0e6ef0927198bd572187594e58123ace73eb796ed266b78611d0cd0"
+    },
+    {
+      "path": "src/components/admin/AdminListingsSection.tsx",
+      "sha256": "369109998da751fb959a824cb6ed20604efbb41eeb8d467b31101db918292101"
+    },
+    {
+      "path": "src/components/admin/AdminLoginPortal.tsx",
+      "sha256": "c4e3d86b0f81988f3cde34a389192b9324954091b792f202d493d7854088e760"
+    },
+    {
+      "path": "src/components/admin/AdminLoginPortal.tsx",
+      "sha256": "c4e3d86b0f81988f3cde34a389192b9324954091b792f202d493d7854088e760"
+    },
+    {
+      "path": "src/components/admin/AdminShared.tsx",
+      "sha256": "008f9759310feba5a4b56fcf97a243dce3edb198d85dd5188f95df9dde78bf8b"
+    },
+    {
+      "path": "src/components/admin/marai/MaraiAdminShell.tsx",
+      "sha256": "b4da04dbff39a51a6f1c23ae3eafb995ca82d96d5c0a7631c5e71db2046dfd4d"
+    },
+    {
+      "path": "src/index.css",
+      "sha256": "764e6058573eccce3f4b29a3466a1ec80547b986c8ec0aeae58be3f160586629"
+    },
+    {
+      "path": "src/lib/analytics.ts",
+      "sha256": "e264d7bbb99125098e49462fa20eb594f0b0ec3e0c29d6dfdd37174a573d3f98"
+    },
+    {
+      "path": "src/lib/api.ts",
+      "sha256": "8ade7bb209526e6498d49794b1dff36a2bd7be168f0afad6e83129993abcaf9a"
+    },
+    {
+      "path": "src/lib/auth-validation.ts",
+      "sha256": "6b8358cfb0e6a9b58932ea4e963d9f1fabc904c7d2b9fad3b611b132cbd112ff"
+    },
+    {
+      "path": "src/lib/banner-themes.ts",
+      "sha256": "cc1803408579614ddf1eff05c8ccd4668dce42a74daa63f258ab01c3ce5cdafe"
+    },
+    {
+      "path": "src/lib/bilingual.ts",
+      "sha256": "a2b2400bdf85ed5aea879a9f780f4dcdfd1fe16574aabacff4d3ae99a6be2d58"
+    },
+    {
+      "path": "src/lib/commission.ts",
+      "sha256": "f76f2e774b43c7ef35dfb8681d1d91f28f85332fb9748b739601da198628b998"
+    },
+    {
+      "path": "src/lib/facebook-auth.ts",
+      "sha256": "43830873438b51e8f3402ef46cd3e5b663cc43ffced333fbb682b790ed4150dc"
+    },
+    {
+      "path": "src/lib/format.ts",
+      "sha256": "2e67d4e25ceea529f185cee9a27ac87d7b15766d4f4bb3af44c683967e10bc66"
+    },
+    {
+      "path": "src/lib/google-auth.ts",
+      "sha256": "fb3dcdd2ab71af2c65aa1b8faf478f4950814308a481a1ac446128fa760efe0a"
+    },
+    {
+      "path": "src/lib/hero-slider.ts",
+      "sha256": "6f11b60065ef3e1e33778a43ef64cf39358ef122b2eeb2cd5a1af4892aaa021f"
+    },
+    {
+      "path": "src/lib/i18n.tsx",
+      "sha256": "a64c618da89659353629e958f405f9c015f36216cf23af11b0267ad92eb4a50b"
+    },
+    {
+      "path": "src/lib/listing-search.ts",
+      "sha256": "2886dbcb6a1103dee25287b8110fdf5963caafe172b12083e3430fa6dcbed005"
+    },
+    {
+      "path": "src/lib/listing-validation.ts",
+      "sha256": "af6fd395605f12bd110c2fa267b742bfd39bf40ef23c5238b837fbc61e59b509"
+    },
+    {
+      "path": "src/lib/marketplace-helpers.ts",
+      "sha256": "85556bb5d6528b6951f934f005f4666d96ccd829f3b5fe60c8157010be6a2e54"
+    },
+    {
+      "path": "src/lib/marketplace-tools.ts",
+      "sha256": "8c63e5b45cc329f1d1d4136334fa377a4f86424488e677dcbb2747bafac7f4b7"
+    },
+    {
+      "path": "src/lib/modal-focus.ts",
+      "sha256": "87617d798151e57450bf1c36101c527cab25b44265fd82a85182969e326db1d0"
+    },
+    {
+      "path": "src/lib/occasions.ts",
+      "sha256": "627e720bdc4f8757a61750b6cef65b967befd4e2cd8cda511370ce586e395fa6"
+    },
+    {
+      "path": "src/lib/router.ts",
+      "sha256": "7c04eb2e399baa94d973d0798d3d70fcfe6b8069a77e804e7f2d356bbf6d70b7"
+    },
+    {
+      "path": "src/lib/saudi-categories.ts",
+      "sha256": "53b37b0557e7c2d81e451a33623382f4e0812883bd83de67e96889e46902c067"
+    },
+    {
+      "path": "src/lib/seller-rating-display.ts",
+      "sha256": "8a8e6e037cf5f2681cd506129b7843d31ca4b4079e8042d8431059598045e3dc"
+    },
+    {
+      "path": "src/lib/share.ts",
+      "sha256": "b1204d1831994c96bb0efb3a78f44a9b4f67f139341cc7842da4a9ffa8c3a21c"
+    },
+    {
+      "path": "src/lib/site-customization-context.tsx",
+      "sha256": "b96e40b8b4d7da6d5b04704a0db4ff2c49321d149dd069631849d1885e72bdf2"
+    },
+    {
+      "path": "src/lib/site-customization.ts",
+      "sha256": "0b4b00bea624b33ad29c7ece71792493e7008918da943c4e7189c932ca43da6b"
+    },
+    {
+      "path": "src/types/marketplace.ts",
+      "sha256": "76dcc8800dd45b50cfc63f542d02893122f8661fb0f601e9f79a7deb5ea9450b"
+    }
+  ]
+}

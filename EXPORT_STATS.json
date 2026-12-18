@@ -1,0 +1,11 @@
+{
+  "zipPath": "C:\\Users\\nrdan\\Desktop\\MIRBAH_ADMIN_DASHBOARD_UI_REDESIGN.zip",
+  "zipSizeBytes": 65997673,
+  "zipSizeMb": 62.94,
+  "exportedFileCount": 163,
+  "adminPageCount": 13,
+  "screenshotCount": 0,
+  "previewDev": "cd extracted && npm install && npm run dev → http://127.0.0.1:5199/?section=overview&lang=ar",
+  "originalRepoUnchanged": true,
+  "secretsIncluded": false
+}

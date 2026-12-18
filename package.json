@@ -1,0 +1,27 @@
+{
+  "name": "mirbah-admin-dashboard-ui-export",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config preview/vite.config.ts",
+    "build": "vite build --config preview/vite.config.ts",
+    "screenshots": "node preview/capture-screenshots.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "react-is": "^19.3.1",
+    "recharts": "^3.11.0",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "playwright": "^1.52.0",
+    "typescript": "^5.8.0"
+  }
+}
